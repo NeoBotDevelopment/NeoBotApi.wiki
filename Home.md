@@ -60,4 +60,4 @@ public class ExampleCommand extends CommandExecutor {
 開発者が制作している音楽Botモジュールがあります。  
 NeoBotCoreが有する多くの機能を使用して作られているためそちらを御覧ください。
 
-[NeoJukePro](https://github.com/nafu-at/NeoJukePro/tree/module)
+[NeoJukePro](https://github.com/NeoBotDevelopment/NeoJukePro)
