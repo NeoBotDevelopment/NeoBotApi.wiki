@@ -19,6 +19,12 @@ public class ExampleModule extends NeoModule {
     public void onEnable() {
         // 有効化されたときに行う処理
         registerCommand(new ExampleCommand("example"));
+
+        // コマンドをグループとして纏めて管理したい場合はコマンドグループが使用できます。
+        registerCommand(new ExampleCommand("example"), "Utils");
+
+        // もし特定のギルドにのみコマンドを登録したい場合はこのようにします。
+        registerCommand(new ExampleCommand("example"), null, guild);
     }
 
     @Override
